@@ -1,0 +1,6 @@
+{
+  // Cloudflare Workers static site (the latest Cloudflare Pages). Deploy with: npx wrangler deploy
+  "name": "kailash-landing-uk",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." }
+}
