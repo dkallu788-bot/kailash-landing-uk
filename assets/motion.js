@@ -43,6 +43,7 @@ mark('main .kicker');mark('main section h2:not(#gallery-title):not(#notice-title
 mark('.quoteTitle p');mark('.planner','zoom');mark('#dates .rate');
 markGroups('.factGrid',':scope>div','',.1);
 markGroups('.features','span','',.08);
+markGroups('.choices','article','',.08);
 markGroups('.routesGrid','article','',.12);
 mark('#packages .rate');
 mark('.journey .split>div:first-child>p');mark('.scene','img');
@@ -57,30 +58,10 @@ $$('.rv').forEach(el=>calm?el.classList.add('in'):io.observe(el));
 // reveal anything already above the fold straight away
 requestAnimationFrame(()=>$$('.rv').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*.92)el.classList.add('in')}));
 
-/* facts: count up the numbers when they appear */
-function countUp(el){
-  const raw=el.textContent,parts=raw.split(/(\d[\d,]*)/);
-  const nums=parts.map(p=>/^\d[\d,]*$/.test(p)&&p!=='2027'?+p.replace(/,/g,''):null);
-  if(!nums.some(n=>n!==null)||calm)return;
-  const t0=performance.now(),dur=1300;
-  (function frame(t){
-    const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);
-    el.textContent=parts.map((p,i)=>nums[i]===null?p:Math.round(nums[i]*e).toLocaleString('en-GB')).join('');
-    if(k<1)requestAnimationFrame(frame);else el.textContent=raw;
-  })(t0);
-}
-const fio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('strong').forEach(countUp);fio.unobserve(e.target)}}),{threshold:.5});
-const fg=$('.factGrid');if(fg)fio.observe(fg);
-
 /* planner: live feedback as details are chosen */
 const planner=$('#inquiry'),schedule=$('.schedule'),cost=$('#cost'),cta=$('[data-wa="planner"]');
-const prog=document.createElement('div');prog.className='pstep';prog.innerHTML='<span id="pstepTxt"></span><i></i>';
-cta&&cta.parentElement.after(prog);
 function plannerState(){
-  const req=['passport','month','party'],done=req.filter(id=>document.getElementById(id).value).length;
   $$('.control').forEach(c=>{const s=c.querySelector('select');c.classList.toggle('filled',!!(s&&s.value))});
-  prog.querySelector('i').style.setProperty('--p',(done/3*100)+'%');
-  $('#pstepTxt').textContent=done===3?'Ready — tap “Get WhatsApp quote”':done+' of 3 details chosen';
   cta&&cta.classList.toggle('ready',!!(document.getElementById('passport').value&&document.getElementById('party').value));
 }
 let lastCost=cost?cost.textContent:'';

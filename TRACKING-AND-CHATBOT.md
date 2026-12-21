@@ -4,11 +4,11 @@
 
 Every event carries `market: UK`, `landing_page: uk_2027`, `tour`, and `click_id` +
 `click_id_type` (Google Ads gclid / gbraid / wbraid, kept 90 days). The page pushes
-`landing_country: UK, page_version: uk-v5` on load.
+`landing_country: UK, page_version: uk-v6` on load.
 
 | Event | When it fires | Extra fields |
 |---|---|---|
-| `whatsapp_click` | Any WhatsApp button — **primary conversion** | `placement` (header, planner, end, mobile), `enquiry_ref` |
+| `whatsapp_click` | Any WhatsApp button — **primary conversion** | `placement` (header, hero, planner, assistant, end, mobile), `enquiry_ref` |
 | `quote_form_completed` | WhatsApp opened with passport and group size chosen | `placement`, `enquiry_ref` |
 | `email_draft_opened` | Email enquiry draft opened | `enquiry_ref` |
 | `package_selected` | Route changed in the planner or a route card | |

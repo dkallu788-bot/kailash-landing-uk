@@ -21,7 +21,7 @@ const tours={
  custom:['Please suggest a route','',0,0,0]
 };
 const tentative={5:[1,10,15,19],6:[1,14,20,26],7:[5,6,13,17,18,24,28,31],8:[4,12,23,24],9:[1,11]};
-const passportLabels={brit:'British passport without OCI',oci:'British passport with OCI',india:'Indian passport',mixed:'Mixed passports',other:'Other passport'};
+const passportLabels={brit:'British passport without OCI',oci:'British passport with OCI',india:'Indian passport (UK resident)',mixed:'Mixed passports',other:'Other passport'};
 const preference=id=>byId(id).value;
 const extras=()=>all('.custom input:checked').map(c=>c.value);
 const currency=n=>n.toLocaleString('en-GB');
@@ -62,9 +62,9 @@ function updateSchedule(){
  p==='mixed'?'Tell us which passports your group holds so we can check a shared departure.':
  p==='other'?'Include the passport country in your message so we can check dates and entry requirements.':
  'We’ll check '+month+' departures for your '+(p==='oci'?'British passport and OCI card':passportLabels[p])+'.';
- byId('guidance').textContent=hint;
+ byId('guidance').textContent=hint+(extras().includes('Full moon at Mansarovar')?' We’ll check which dates aim to reach the lake for Purnima.':'');
  const [name,start,days,usd,gbp]=tours[t];
- byId('cost').textContent=usd?start+' · '+days+' days · '+(privateTrip?'Private quote on request':'US$'+currency(usd)+' (approx. £'+currency(gbp)+') per person, twin share'):'Route and price on request';
+ byId('cost').textContent=usd?start+' · '+days+' days · '+(privateTrip?'Private quote on request':'US$'+currency(usd)+' (approx. £'+currency(gbp)+') per person sharing'):'Route and price on request';
 }
 function draft(){
  const p=preference('passport'),m=preference('month'),n=preference('party'),t=preference('tour');
@@ -73,9 +73,12 @@ function draft(){
  const trip=start==='Lhasa'?name+' ('+duration+' days)':start?name+' from '+start+' ('+duration+' days)':name;
  const parts=['Namaste! I’m planning the Kailash Mansarovar Yatra from the UK in 2027.',trip,date];
  if(p)parts.push(passportLabels[p]);
+ const companions=preference('companions');
+ if(companions && companions!=='solo')parts.push('Travelling with: '+byId('companions').selectedOptions[0].text);
+ if(p==='mixed')parts.push('Can our group travel together on the same departure?');
  if(n)parts.push(n+(n==='1'?' pilgrim':' pilgrims'));
  if(extra.length)parts.push('Preferences: '+extra.join(', '));
- parts.push('Could you check suitable dates, documents and availability, and send an itemised USD quote with the GBP estimate, deposit and cancellation terms?','Ref: '+reference);
+ parts.push('Please send suitable dates, a document checklist and an itemised USD quote with a GBP estimate, deposit and cancellation terms.','Ref: '+reference);
  return {message:parts.join('\n'),summary:[trip,date,n?n+(n==='1'?' pilgrim':' pilgrims'):''].filter(Boolean).join(' · ')};
 }
 function render(){
@@ -86,6 +89,12 @@ function render(){
 }
 function refresh(){updateSchedule();render()}
 function handleChange(id){
+ const companions=byId('companions'),party=byId('party');
+ if(id==='companions'){
+   if(companions.value==='solo')party.value='1';
+   else if(companions.value && party.value==='1')party.value='';
+ }
+ if(id==='party' && companions.value && (party.value==='1')!==(companions.value==='solo'))companions.value='';
  refresh();
  if(id==='tour')eventFor('package_selected');
  if(id==='departure'||id==='month')eventFor('departure_selected',{month:preference('month')||'flexible',date_selected:!!preference('departure')});
@@ -96,6 +105,14 @@ all('[data-pick]').forEach(btn=>btn.onclick=()=>{
  handleChange('tour');
  byId('dates').scrollIntoView({block:'start'});
  byId('tour').focus({preventScroll:true});
+});
+all('[data-extra]').forEach(btn=>btn.onclick=()=>{
+ const choice=all('.custom input').find(input=>input.value===btn.dataset.extra);
+ byId('inquiry').querySelector('.personal').open=true;
+ choice.checked=true;
+ choice.dispatchEvent(new Event('change',{bubbles:true}));
+ choice.scrollIntoView({block:'center'});
+ choice.focus({preventScroll:true});
 });
 let lastCompleted='';
 all('[data-wa]').forEach(a=>a.addEventListener('click',()=>{
@@ -143,7 +160,7 @@ emailForm.onsubmit=e=>{
  if(!byId('name').value.trim()){byId('name').focus();return}
  eventFor('email_draft_opened',{enquiry_ref:reference});
  recordClick(reference);
- location.href='mailto:anil@kailashtripplanner.com?subject='+encodeURIComponent('UK Yatra 2027 enquiry '+reference)+'&body='+encodeURIComponent(emailBody());
+ location.href='mailto:booking@kailashtripplanner.com?subject='+encodeURIComponent('UK Yatra 2027 enquiry '+reference)+'&body='+encodeURIComponent(emailBody());
 };
 byId('emailCopy').onclick=async()=>{
  if(!emailForm.reportValidity())return;
@@ -152,21 +169,28 @@ byId('emailCopy').onclick=async()=>{
 };
 const help=byId('help'),assistant=byId('assistant');
 function showHelp(){help.hidden=window.scrollY<document.querySelector('.hero').offsetHeight*.8 || document.querySelector('.final').getBoundingClientRect().top<innerHeight}
-showHelp();window.addEventListener('scroll',showHelp,{passive:true});
-function step(text,choices){
+showHelp();window.addEventListener('scroll',showHelp,{passive:true});window.addEventListener('resize',showHelp);
+function step(text,choices,showQuote=false){
+ const quote=byId('helpQuote');
+ quote.hidden=!showQuote;
  byId('answer').textContent=text;const options=byId('responses');options.replaceChildren();
  for(const [label,action] of choices){
  const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=action;options.appendChild(b);
  }
- options.firstElementChild?.focus({preventScroll:true});
+ assistant.scrollTop=0;
+ (showQuote?quote:options.firstElementChild)?.focus({preventScroll:true});
 }
 function choose(id,next,question){
- step(question,[...byId(id).options].filter(o=>o.value||id==='month').map(o=>[o.text,()=>{byId(id).value=o.value;handleChange(id);next()}]));
+ step(question,[...byId(id).options].filter(o=>o.value||['month','companions','party'].includes(id)).map(o=>[o.text==='Optional'?'Skip this question':o.text,()=>{byId(id).value=o.value;byId(id).dispatchEvent(new Event('change',{bubbles:true}));next()}]));
 }
-function goPlanner(){assistant.close();byId('dates').scrollIntoView()}
-function finish(){step(draft().summary+' — '+byId('guidance').textContent,[['Review dates and request a quote',goPlanner],['Start again',startHelp]])}
+function finish(){
+ const details=[draft().summary,passportLabels[preference('passport')]];
+ if(preference('companions') && preference('companions')!=='solo')details.push(byId('companions').selectedOptions[0].text);
+ step([...details,...extras()].join(' · ')+'\nReview your details and tap Send in WhatsApp.',[['Start again',startHelp]],true);
+}
 function partyStep(){choose('party',finish,'How many pilgrims are travelling?')}
-function monthStep(){choose('month',partyStep,'When would you like to travel?')}
+function companionsStep(){choose('companions',()=>preference('companions')==='solo'?finish():partyStep(),'Who will you travel with?')}
+function monthStep(){choose('month',companionsStep,'When would you like to travel?')}
 function routeStep(){choose('tour',monthStep,'Which route would you prefer?')}
-function startHelp(){step('Namaste! Are you planning a 2027 Kailash Yatra from the UK?',[['Yes, help me plan',()=>choose('passport',routeStep,'Which passport will you travel on?')],['Compare the routes',()=>{assistant.close();byId('packages').scrollIntoView()}],['Read passport and visa guidance',()=>{assistant.close();const detail=all('#faq details')[2];detail.open=true;detail.scrollIntoView()}]])}
+function startHelp(){step('Namaste! How can we help you plan your 2027 Kailash Yatra from the UK?',[['Find dates for my Yatra',()=>choose('passport',routeStep,'Which passport will you travel on?')],['Compare the routes',()=>{assistant.close();byId('packages').scrollIntoView()}],['Read passport and visa guidance',()=>{assistant.close();const detail=byId('visa-help');detail.open=true;detail.scrollIntoView()}]])}
 help.addEventListener('click',startHelp);
