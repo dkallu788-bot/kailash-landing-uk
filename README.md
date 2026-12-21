@@ -2,16 +2,11 @@
 
 Static Google Ads landing page, published on Cloudflare Workers / Pages (`kailash-landing-uk`).
 
-`index.html` is built from `src/v4/` (layout, copy and styles in `src/v4/page.html`,
-tracking in `src/v4/page.js`) plus `src/data.json` (departures, itinerary, FAQs,
-inclusions, cancellation terms). The Typebot concierge is embedded at the end of
-`src/v4/page.html`. Edit those, then:
-
-    python src/v4/build.py
-
-The previous design (v3, 4-step quote) is kept in `src/` (`python src/build.py`).
-
-The main-page builder in `kailash-country-builder` skips the UK site.
+`index.html` + `assets/` are the supplied UK design (Kailash2027.zip, dist/) with:
+Google Tag Manager added, British passports (with or without OCI) shown the fixed
+Overland dates, the Google Ads click id kept on every event, and a motion layer
+(`assets/motion.css`, `assets/motion.js`) for scroll reveals, hero motion and planner
+feedback. Edit these files directly. Earlier designs are kept in `src/` (not published).
 
 Tracking events and the UK chatbot script: see `TRACKING-AND-CHATBOT.md`.
 

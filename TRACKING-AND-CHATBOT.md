@@ -2,24 +2,26 @@
 
 ## Events pushed to the GTM dataLayer (container GTM-5ZDQ4GC4)
 
-Every event carries `landing_country` (UK), `enquiry_ref`, and `click_id` + `click_id_type`
-(Google Ads gclid / gbraid / wbraid, kept 90 days). The page pushes `page_version: uk-v4` on load.
+Every event carries `market: UK`, `landing_page: uk_2027`, `tour`, and `click_id` +
+`click_id_type` (Google Ads gclid / gbraid / wbraid, kept 90 days). The page pushes
+`landing_country: UK, page_version: uk-v5` on load.
 
 | Event | When it fires | Extra fields |
 |---|---|---|
-| `chat_cta_click` | A button that points to the Typebot concierge | `cta_location` |
-| `chat_engaged` | The visitor answers the Typebot for the first time — **primary lead signal** | |
-| `whatsapp_click` | Any WhatsApp button or a departure date | `cta_location`, `departure` |
-| `call_click` | A phone number is tapped | `cta_location` |
-| `passport_tab` | Passport switch used | `passport` |
-| `month_tab`, `itinerary_expand`, `faq_open`, `video_play`, `pdf_download` | Engagement | |
+| `whatsapp_click` | Any WhatsApp button — **primary conversion** | `placement` (header, planner, end, mobile), `enquiry_ref` |
+| `quote_form_completed` | WhatsApp opened with passport and group size chosen | `placement`, `enquiry_ref` |
+| `email_draft_opened` | Email enquiry draft opened | `enquiry_ref` |
+| `package_selected` | Route changed in the planner or a route card | |
+| `departure_selected` | Month or a provisional date chosen | `month`, `date_selected` |
+| `testimonial_click` | A video review opened | |
 
-Suggested Google Ads setup: `chat_engaged` and `whatsapp_click` as primary conversions,
-`call_click` as secondary.
+Each WhatsApp message ends with `Ref: KTP-UK-XXXXXXXXXX`; a new reference is made after
+every WhatsApp open. Suggested Google Ads setup: `quote_form_completed` as the primary
+conversion, `whatsapp_click` and `email_draft_opened` as secondary.
 
 ## Matching real WhatsApp enquiries to ad clicks
 
-Every WhatsApp message ends with `Ref: UK-XXXXXX`. The same reference is in the dataLayer
+Every WhatsApp message ends with `Ref: KTP-UK-XXXXXXXXXX`. The same reference is in the dataLayer
 together with the click id. To count real conversations, qualified leads and bookings
 (not just button clicks), record the Ref in your CRM or sheet when the chat arrives, then
 upload those as offline conversions in Google Ads (click id + conversion name + time):
