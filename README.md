@@ -2,9 +2,12 @@
 
 Static Google Ads landing page, published on Cloudflare Workers / Pages (`kailash-landing-uk`).
 
-`index.html` is generated from the main landing page (`kailash-landing` repo) by
-`build_country_pages.py` in the `kailash-country-builder` folder. Edit the country
-text there, not here, then rebuild and redeploy:
+`index.html` is maintained by hand (rebuilt in December 2026 from the conversion review:
+passport-specific dates, one enquiry flow, tracking events). It is no longer generated from
+the main page; the builder in `kailash-country-builder` skips the UK site.
 
-    python build_country_pages.py
-    npx wrangler deploy        (run inside this folder)
+Tracking events and the UK chatbot script: see `TRACKING-AND-CHATBOT.md`.
+
+Deploy (run inside this folder):
+
+    npx wrangler deploy
