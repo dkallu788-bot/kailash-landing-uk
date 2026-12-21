@@ -3,21 +3,25 @@
 ## Events pushed to the GTM dataLayer (container GTM-5ZDQ4GC4)
 
 Every event carries: `landing_country` (UK), `enquiry_ref`, `click_id` + `click_id_type`
-(the Google Ads gclid / gbraid / wbraid, kept for 90 days), `package`, `passport`, `month`, `departure`.
+(the Google Ads gclid / gbraid / wbraid, kept for 90 days), `passport`, `route`, `month`,
+`pilgrims`, `departure`. The page also pushes `page_version: uk-v3` on load.
 
 | Event | When it fires | Extra fields |
 |---|---|---|
-| `whatsapp_click` | Any WhatsApp button or the quote form opens WhatsApp | `cta_location`: header, hero, offer, package, dates, final_contact, footer, float, sticky, quote_form, custom_form |
-| `package_selected` | A tour is chosen (dates, itinerary tab, "See dates", quote form) | `source` |
-| `departure_selected` | A departure date is tapped | `departure_month` |
-| `passport_selected` | A passport is chosen | `source` |
-| `month_selected` | A month is chosen | `source` |
-| `quote_form_completed` | The quote form or custom-Yatra form is submitted | `form`, `pilgrims` |
-| `video_play` | The featured pilgrim video is played | `video_id` |
-| `custom_planner_opened` | The custom-Yatra planner is opened | |
+| `quote_cta_click` | A "Get My Personalised Yatra Quote" button is clicked | `cta_location`: hero, price, final, sticky |
+| `quote_start` | The first quote question is answered | `first_step` |
+| `quote_step_completed` | Each quote question is answered | `step`, `value` |
+| `quote_form_completed` | All four questions answered (summary shown) — **main lead micro-conversion** | `route_price_usd` |
+| `whatsapp_click` | A WhatsApp button is clicked — **primary conversion** | `cta_location`: quote_result, header |
+| `call_click` | A phone number is tapped | `cta_location` |
+| `departure_selected` | A departure date is tapped | `source`: quote_result or dates |
+| `package_selected` | "Get a quote" on another route | `source` |
+| `quote_edit` | "Change answers" | |
+| `month_tab`, `itinerary_expand`, `faq_open`, `video_play`, `pdf_download` | Engagement | |
 
-To set up in GTM: one Custom Event trigger per event name, a GA4 Event tag per trigger, and a
-Google Ads Conversion tag on `quote_form_completed` and `whatsapp_click` (secondary conversions).
+Suggested Google Ads setup: `whatsapp_click` with `cta_location = quote_result` as the
+primary conversion; `quote_form_completed`, `call_click` and other `whatsapp_click`s as
+secondary conversions.
 
 ## Matching real WhatsApp enquiries to ad clicks
 

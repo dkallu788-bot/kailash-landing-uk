@@ -1,0 +1,1229 @@
+{
+ "deps": [
+  {
+   "k": "tat",
+   "m": "May 2027",
+   "d": "arriving in Kathmandu on Sat 01 May 2027 and departing Thu 13 May 2027",
+   "l": "1 May → 13 May",
+   "s": "Arrive Sat · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "May 2027",
+   "d": "arriving in Kathmandu on Mon 10 May 2027 and departing Sat 22 May 2027",
+   "l": "10 May → 22 May",
+   "s": "Arrive Mon · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "May 2027",
+   "d": "arriving in Kathmandu on Sat 15 May 2027 and departing Thu 27 May 2027 (Full Moon batch)",
+   "l": "15 May → 27 May",
+   "s": "Arrive Sat · 13 days",
+   "f": "Full moon at Mansarovar · 20 May"
+  },
+  {
+   "k": "tat",
+   "m": "May 2027",
+   "d": "arriving in Kathmandu on Wed 19 May 2027 and departing Mon 31 May 2027",
+   "l": "19 May → 31 May",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "June 2027",
+   "d": "arriving in Kathmandu on Tue 01 Jun 2027 and departing Sun 13 Jun 2027",
+   "l": "1 Jun → 13 Jun",
+   "s": "Arrive Tue · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "June 2027",
+   "d": "arriving in Kathmandu on Mon 14 Jun 2027 and departing Sat 26 Jun 2027 (Full Moon batch)",
+   "l": "14 Jun → 26 Jun",
+   "s": "Arrive Mon · 13 days",
+   "f": "Full moon at Mansarovar · 19 Jun"
+  },
+  {
+   "k": "tat",
+   "m": "June 2027",
+   "d": "arriving in Kathmandu on Sun 20 Jun 2027 and departing Fri 02 Jul 2027",
+   "l": "20 Jun → 2 Jul",
+   "s": "Arrive Sun · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "June 2027",
+   "d": "arriving in Kathmandu on Sat 26 Jun 2027 and departing Thu 08 Jul 2027",
+   "l": "26 Jun → 8 Jul",
+   "s": "Arrive Sat · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "July 2027",
+   "d": "arriving in Kathmandu on Mon 05 Jul 2027 and departing Sat 17 Jul 2027",
+   "l": "5 Jul → 17 Jul",
+   "s": "Arrive Mon · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "July 2027",
+   "d": "arriving in Kathmandu on Tue 06 Jul 2027 and departing Sun 18 Jul 2027",
+   "l": "6 Jul → 18 Jul",
+   "s": "Arrive Tue · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "July 2027",
+   "d": "arriving in Kathmandu on Tue 13 Jul 2027 and departing Sun 25 Jul 2027 (Guru Purnima batch)",
+   "l": "13 Jul → 25 Jul",
+   "s": "Arrive Tue · 13 days",
+   "f": "Guru Purnima at Mansarovar · 18 Jul"
+  },
+  {
+   "k": "tat",
+   "m": "July 2027",
+   "d": "arriving in Kathmandu on Sat 17 Jul 2027 and departing Thu 29 Jul 2027",
+   "l": "17 Jul → 29 Jul",
+   "s": "Arrive Sat · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "July 2027",
+   "d": "arriving in Kathmandu on Sun 18 Jul 2027 and departing Fri 30 Jul 2027",
+   "l": "18 Jul → 30 Jul",
+   "s": "Arrive Sun · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "July 2027",
+   "d": "arriving in Kathmandu on Sat 24 Jul 2027 and departing Thu 05 Aug 2027",
+   "l": "24 Jul → 5 Aug",
+   "s": "Arrive Sat · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "July 2027",
+   "d": "arriving in Kathmandu on Wed 28 Jul 2027 and departing Mon 09 Aug 2027",
+   "l": "28 Jul → 9 Aug",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "July 2027",
+   "d": "arriving in Kathmandu on Sat 31 Jul 2027 and departing Thu 12 Aug 2027",
+   "l": "31 Jul → 12 Aug",
+   "s": "Arrive Sat · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "August 2027",
+   "d": "arriving in Kathmandu on Wed 04 Aug 2027 and departing Mon 16 Aug 2027",
+   "l": "4 Aug → 16 Aug",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "August 2027",
+   "d": "arriving in Kathmandu on Thu 12 Aug 2027 and departing Tue 24 Aug 2027 (Full Moon batch)",
+   "l": "12 Aug → 24 Aug",
+   "s": "Arrive Thu · 13 days",
+   "f": "Full moon at Mansarovar · 17 Aug"
+  },
+  {
+   "k": "tat",
+   "m": "August 2027",
+   "d": "arriving in Kathmandu on Mon 23 Aug 2027 and departing Sat 04 Sep 2027",
+   "l": "23 Aug → 4 Sep",
+   "s": "Arrive Mon · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "August 2027",
+   "d": "arriving in Kathmandu on Tue 24 Aug 2027 and departing Sun 05 Sep 2027",
+   "l": "24 Aug → 5 Sep",
+   "s": "Arrive Tue · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "September 2027",
+   "d": "arriving in Kathmandu on Wed 01 Sep 2027 and departing Mon 13 Sep 2027",
+   "l": "1 Sep → 13 Sep",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "tat",
+   "m": "September 2027",
+   "d": "arriving in Kathmandu on Sat 11 Sep 2027 and departing Thu 23 Sep 2027 (Full Moon batch)",
+   "l": "11 Sep → 23 Sep",
+   "s": "Arrive Sat · 13 days",
+   "f": "Full moon at Mansarovar · 16 Sep"
+  },
+  {
+   "k": "heli10",
+   "m": "May 2027",
+   "d": "with Lucknow pickup on Wed 05 May 2027 and ending Fri 14 May 2027",
+   "l": "5 May → 14 May",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "May 2027",
+   "d": "with Lucknow pickup on Thu 13 May 2027 and ending Sat 22 May 2027",
+   "l": "13 May → 22 May",
+   "s": "Pickup Thu · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "May 2027",
+   "d": "with Lucknow pickup on Sun 16 May 2027 and ending Tue 25 May 2027 (Full Moon batch)",
+   "l": "16 May → 25 May",
+   "s": "Pickup Sun · 10 days",
+   "f": "Full moon at Mansarovar · 20 May"
+  },
+  {
+   "k": "heli10",
+   "m": "May 2027",
+   "d": "with Lucknow pickup on Wed 26 May 2027 and ending Fri 04 Jun 2027",
+   "l": "26 May → 4 Jun",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "June 2027",
+   "d": "with Lucknow pickup on Wed 02 Jun 2027 and ending Fri 11 Jun 2027",
+   "l": "2 Jun → 11 Jun",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "June 2027",
+   "d": "with Lucknow pickup on Fri 11 Jun 2027 and ending Sun 20 Jun 2027",
+   "l": "11 Jun → 20 Jun",
+   "s": "Pickup Fri · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "June 2027",
+   "d": "with Lucknow pickup on Tue 15 Jun 2027 and ending Thu 24 Jun 2027 (Full Moon batch)",
+   "l": "15 Jun → 24 Jun",
+   "s": "Pickup Tue · 10 days",
+   "f": "Full moon at Mansarovar · 19 Jun"
+  },
+  {
+   "k": "heli10",
+   "m": "June 2027",
+   "d": "with Lucknow pickup on Wed 23 Jun 2027 and ending Fri 02 Jul 2027",
+   "l": "23 Jun → 2 Jul",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "July 2027",
+   "d": "with Lucknow pickup on Thu 08 Jul 2027 and ending Sat 17 Jul 2027",
+   "l": "8 Jul → 17 Jul",
+   "s": "Pickup Thu · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "July 2027",
+   "d": "with Lucknow pickup on Wed 14 Jul 2027 and ending Fri 23 Jul 2027 (Guru Purnima batch)",
+   "l": "14 Jul → 23 Jul",
+   "s": "Pickup Wed · 10 days",
+   "f": "Guru Purnima at Mansarovar · 18 Jul"
+  },
+  {
+   "k": "heli10",
+   "m": "July 2027",
+   "d": "with Lucknow pickup on Thu 15 Jul 2027 and ending Sat 24 Jul 2027",
+   "l": "15 Jul → 24 Jul",
+   "s": "Pickup Thu · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "July 2027",
+   "d": "with Lucknow pickup on Wed 21 Jul 2027 and ending Fri 30 Jul 2027",
+   "l": "21 Jul → 30 Jul",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "August 2027",
+   "d": "with Lucknow pickup on Fri 06 Aug 2027 and ending Sun 15 Aug 2027",
+   "l": "6 Aug → 15 Aug",
+   "s": "Pickup Fri · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "August 2027",
+   "d": "with Lucknow pickup on Tue 10 Aug 2027 and ending Thu 19 Aug 2027",
+   "l": "10 Aug → 19 Aug",
+   "s": "Pickup Tue · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "August 2027",
+   "d": "with Lucknow pickup on Fri 13 Aug 2027 and ending Sun 22 Aug 2027 (Full Moon batch)",
+   "l": "13 Aug → 22 Aug",
+   "s": "Pickup Fri · 10 days",
+   "f": "Full moon at Mansarovar · 17 Aug"
+  },
+  {
+   "k": "heli10",
+   "m": "August 2027",
+   "d": "with Lucknow pickup on Wed 25 Aug 2027 and ending Fri 03 Sep 2027",
+   "l": "25 Aug → 3 Sep",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "September 2027",
+   "d": "with Lucknow pickup on Sat 04 Sep 2027 and ending Mon 13 Sep 2027",
+   "l": "4 Sep → 13 Sep",
+   "s": "Pickup Sat · 10 days",
+   "f": ""
+  },
+  {
+   "k": "heli10",
+   "m": "September 2027",
+   "d": "with Lucknow pickup on Sun 12 Sep 2027 and ending Tue 21 Sep 2027 (Full Moon batch)",
+   "l": "12 Sep → 21 Sep",
+   "s": "Pickup Sun · 10 days",
+   "f": "Full moon at Mansarovar · 16 Sep"
+  },
+  {
+   "k": "heli10",
+   "m": "September 2027",
+   "d": "with Lucknow pickup on Wed 22 Sep 2027 and ending Fri 01 Oct 2027",
+   "l": "22 Sep → 1 Oct",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "May 2027",
+   "d": "with Lucknow pickup on Wed 05 May 2027 and ending Fri 14 May 2027",
+   "l": "5 May → 14 May",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "May 2027",
+   "d": "with Lucknow pickup on Thu 13 May 2027 and ending Sat 22 May 2027",
+   "l": "13 May → 22 May",
+   "s": "Pickup Thu · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "May 2027",
+   "d": "with Lucknow pickup on Sun 16 May 2027 and ending Tue 25 May 2027 (Full Moon batch)",
+   "l": "16 May → 25 May",
+   "s": "Pickup Sun · 10 days",
+   "f": "Full moon at Mansarovar · 20 May"
+  },
+  {
+   "k": "jeep10",
+   "m": "May 2027",
+   "d": "with Lucknow pickup on Wed 26 May 2027 and ending Fri 04 Jun 2027",
+   "l": "26 May → 4 Jun",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "June 2027",
+   "d": "with Lucknow pickup on Wed 02 Jun 2027 and ending Fri 11 Jun 2027",
+   "l": "2 Jun → 11 Jun",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "June 2027",
+   "d": "with Lucknow pickup on Fri 11 Jun 2027 and ending Sun 20 Jun 2027",
+   "l": "11 Jun → 20 Jun",
+   "s": "Pickup Fri · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "June 2027",
+   "d": "with Lucknow pickup on Tue 15 Jun 2027 and ending Thu 24 Jun 2027 (Full Moon batch)",
+   "l": "15 Jun → 24 Jun",
+   "s": "Pickup Tue · 10 days",
+   "f": "Full moon at Mansarovar · 19 Jun"
+  },
+  {
+   "k": "jeep10",
+   "m": "June 2027",
+   "d": "with Lucknow pickup on Wed 23 Jun 2027 and ending Fri 02 Jul 2027",
+   "l": "23 Jun → 2 Jul",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "July 2027",
+   "d": "with Lucknow pickup on Thu 08 Jul 2027 and ending Sat 17 Jul 2027",
+   "l": "8 Jul → 17 Jul",
+   "s": "Pickup Thu · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "July 2027",
+   "d": "with Lucknow pickup on Wed 14 Jul 2027 and ending Fri 23 Jul 2027 (Guru Purnima batch)",
+   "l": "14 Jul → 23 Jul",
+   "s": "Pickup Wed · 10 days",
+   "f": "Guru Purnima at Mansarovar · 18 Jul"
+  },
+  {
+   "k": "jeep10",
+   "m": "July 2027",
+   "d": "with Lucknow pickup on Thu 15 Jul 2027 and ending Sat 24 Jul 2027",
+   "l": "15 Jul → 24 Jul",
+   "s": "Pickup Thu · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "July 2027",
+   "d": "with Lucknow pickup on Wed 21 Jul 2027 and ending Fri 30 Jul 2027",
+   "l": "21 Jul → 30 Jul",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "August 2027",
+   "d": "with Lucknow pickup on Fri 06 Aug 2027 and ending Sun 15 Aug 2027",
+   "l": "6 Aug → 15 Aug",
+   "s": "Pickup Fri · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "August 2027",
+   "d": "with Lucknow pickup on Tue 10 Aug 2027 and ending Thu 19 Aug 2027",
+   "l": "10 Aug → 19 Aug",
+   "s": "Pickup Tue · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "August 2027",
+   "d": "with Lucknow pickup on Fri 13 Aug 2027 and ending Sun 22 Aug 2027 (Full Moon batch)",
+   "l": "13 Aug → 22 Aug",
+   "s": "Pickup Fri · 10 days",
+   "f": "Full moon at Mansarovar · 17 Aug"
+  },
+  {
+   "k": "jeep10",
+   "m": "August 2027",
+   "d": "with Lucknow pickup on Wed 25 Aug 2027 and ending Fri 03 Sep 2027",
+   "l": "25 Aug → 3 Sep",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "September 2027",
+   "d": "with Lucknow pickup on Sat 04 Sep 2027 and ending Mon 13 Sep 2027",
+   "l": "4 Sep → 13 Sep",
+   "s": "Pickup Sat · 10 days",
+   "f": ""
+  },
+  {
+   "k": "jeep10",
+   "m": "September 2027",
+   "d": "with Lucknow pickup on Sun 12 Sep 2027 and ending Tue 21 Sep 2027 (Full Moon batch)",
+   "l": "12 Sep → 21 Sep",
+   "s": "Pickup Sun · 10 days",
+   "f": "Full moon at Mansarovar · 16 Sep"
+  },
+  {
+   "k": "jeep10",
+   "m": "September 2027",
+   "d": "with Lucknow pickup on Wed 22 Sep 2027 and ending Fri 01 Oct 2027",
+   "l": "22 Sep → 1 Oct",
+   "s": "Pickup Wed · 10 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "May 2027",
+   "d": "arriving in Lhasa on Wed 05 May 2027 and ending Sun 16 May 2027",
+   "l": "5 May → 16 May",
+   "s": "Arrive Wed · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "May 2027",
+   "d": "arriving in Lhasa on Thu 13 May 2027 and ending Mon 24 May 2027",
+   "l": "13 May → 24 May",
+   "s": "Arrive Thu · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "May 2027",
+   "d": "arriving in Lhasa on Sun 16 May 2027 and ending Thu 27 May 2027 (Full Moon batch)",
+   "l": "16 May → 27 May",
+   "s": "Arrive Sun · 12 days",
+   "f": "Full moon at Mansarovar · 20 May"
+  },
+  {
+   "k": "lhasa12",
+   "m": "May 2027",
+   "d": "arriving in Lhasa on Wed 26 May 2027 and ending Sun 06 Jun 2027",
+   "l": "26 May → 6 Jun",
+   "s": "Arrive Wed · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "June 2027",
+   "d": "arriving in Lhasa on Wed 02 Jun 2027 and ending Sun 13 Jun 2027",
+   "l": "2 Jun → 13 Jun",
+   "s": "Arrive Wed · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "June 2027",
+   "d": "arriving in Lhasa on Fri 11 Jun 2027 and ending Tue 22 Jun 2027",
+   "l": "11 Jun → 22 Jun",
+   "s": "Arrive Fri · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "June 2027",
+   "d": "arriving in Lhasa on Tue 15 Jun 2027 and ending Sat 26 Jun 2027 (Full Moon batch)",
+   "l": "15 Jun → 26 Jun",
+   "s": "Arrive Tue · 12 days",
+   "f": "Full moon at Mansarovar · 19 Jun"
+  },
+  {
+   "k": "lhasa12",
+   "m": "June 2027",
+   "d": "arriving in Lhasa on Wed 23 Jun 2027 and ending Sun 04 Jul 2027",
+   "l": "23 Jun → 4 Jul",
+   "s": "Arrive Wed · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "July 2027",
+   "d": "arriving in Lhasa on Thu 08 Jul 2027 and ending Mon 19 Jul 2027",
+   "l": "8 Jul → 19 Jul",
+   "s": "Arrive Thu · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "July 2027",
+   "d": "arriving in Lhasa on Wed 14 Jul 2027 and ending Sun 25 Jul 2027 (Guru Purnima batch)",
+   "l": "14 Jul → 25 Jul",
+   "s": "Arrive Wed · 12 days",
+   "f": "Guru Purnima at Mansarovar · 18 Jul"
+  },
+  {
+   "k": "lhasa12",
+   "m": "July 2027",
+   "d": "arriving in Lhasa on Thu 15 Jul 2027 and ending Mon 26 Jul 2027",
+   "l": "15 Jul → 26 Jul",
+   "s": "Arrive Thu · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "July 2027",
+   "d": "arriving in Lhasa on Wed 21 Jul 2027 and ending Sun 01 Aug 2027",
+   "l": "21 Jul → 1 Aug",
+   "s": "Arrive Wed · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "August 2027",
+   "d": "arriving in Lhasa on Fri 06 Aug 2027 and ending Tue 17 Aug 2027",
+   "l": "6 Aug → 17 Aug",
+   "s": "Arrive Fri · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "August 2027",
+   "d": "arriving in Lhasa on Tue 10 Aug 2027 and ending Sat 21 Aug 2027",
+   "l": "10 Aug → 21 Aug",
+   "s": "Arrive Tue · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "August 2027",
+   "d": "arriving in Lhasa on Fri 13 Aug 2027 and ending Tue 24 Aug 2027 (Full Moon batch)",
+   "l": "13 Aug → 24 Aug",
+   "s": "Arrive Fri · 12 days",
+   "f": "Full moon at Mansarovar · 17 Aug"
+  },
+  {
+   "k": "lhasa12",
+   "m": "August 2027",
+   "d": "arriving in Lhasa on Wed 25 Aug 2027 and ending Sun 05 Sep 2027",
+   "l": "25 Aug → 5 Sep",
+   "s": "Arrive Wed · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "September 2027",
+   "d": "arriving in Lhasa on Sat 04 Sep 2027 and ending Wed 15 Sep 2027",
+   "l": "4 Sep → 15 Sep",
+   "s": "Arrive Sat · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa12",
+   "m": "September 2027",
+   "d": "arriving in Lhasa on Sun 12 Sep 2027 and ending Thu 23 Sep 2027 (Full Moon batch)",
+   "l": "12 Sep → 23 Sep",
+   "s": "Arrive Sun · 12 days",
+   "f": "Full moon at Mansarovar · 16 Sep"
+  },
+  {
+   "k": "lhasa12",
+   "m": "September 2027",
+   "d": "arriving in Lhasa on Wed 22 Sep 2027 and ending Sun 03 Oct 2027",
+   "l": "22 Sep → 3 Oct",
+   "s": "Arrive Wed · 12 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "May 2027",
+   "d": "arriving in Lhasa on Wed 05 May 2027 and ending Mon 17 May 2027",
+   "l": "5 May → 17 May",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "May 2027",
+   "d": "arriving in Lhasa on Thu 13 May 2027 and ending Tue 25 May 2027",
+   "l": "13 May → 25 May",
+   "s": "Arrive Thu · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "May 2027",
+   "d": "arriving in Lhasa on Sat 15 May 2027 and ending Thu 27 May 2027 (Full Moon batch)",
+   "l": "15 May → 27 May",
+   "s": "Arrive Sat · 13 days",
+   "f": "Full moon at Mansarovar · 20 May"
+  },
+  {
+   "k": "lhasa13",
+   "m": "May 2027",
+   "d": "arriving in Lhasa on Wed 26 May 2027 and ending Mon 07 Jun 2027",
+   "l": "26 May → 7 Jun",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "June 2027",
+   "d": "arriving in Lhasa on Wed 02 Jun 2027 and ending Mon 14 Jun 2027",
+   "l": "2 Jun → 14 Jun",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "June 2027",
+   "d": "arriving in Lhasa on Fri 11 Jun 2027 and ending Wed 23 Jun 2027",
+   "l": "11 Jun → 23 Jun",
+   "s": "Arrive Fri · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "June 2027",
+   "d": "arriving in Lhasa on Mon 14 Jun 2027 and ending Sat 26 Jun 2027 (Full Moon batch)",
+   "l": "14 Jun → 26 Jun",
+   "s": "Arrive Mon · 13 days",
+   "f": "Full moon at Mansarovar · 19 Jun"
+  },
+  {
+   "k": "lhasa13",
+   "m": "June 2027",
+   "d": "arriving in Lhasa on Wed 23 Jun 2027 and ending Mon 05 Jul 2027",
+   "l": "23 Jun → 5 Jul",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "July 2027",
+   "d": "arriving in Lhasa on Thu 08 Jul 2027 and ending Tue 20 Jul 2027",
+   "l": "8 Jul → 20 Jul",
+   "s": "Arrive Thu · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "July 2027",
+   "d": "arriving in Lhasa on Tue 13 Jul 2027 and ending Sun 25 Jul 2027 (Guru Purnima batch)",
+   "l": "13 Jul → 25 Jul",
+   "s": "Arrive Tue · 13 days",
+   "f": "Guru Purnima at Mansarovar · 18 Jul"
+  },
+  {
+   "k": "lhasa13",
+   "m": "July 2027",
+   "d": "arriving in Lhasa on Thu 15 Jul 2027 and ending Tue 27 Jul 2027",
+   "l": "15 Jul → 27 Jul",
+   "s": "Arrive Thu · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "July 2027",
+   "d": "arriving in Lhasa on Wed 21 Jul 2027 and ending Mon 02 Aug 2027",
+   "l": "21 Jul → 2 Aug",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "August 2027",
+   "d": "arriving in Lhasa on Fri 06 Aug 2027 and ending Wed 18 Aug 2027",
+   "l": "6 Aug → 18 Aug",
+   "s": "Arrive Fri · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "August 2027",
+   "d": "arriving in Lhasa on Tue 10 Aug 2027 and ending Sun 22 Aug 2027",
+   "l": "10 Aug → 22 Aug",
+   "s": "Arrive Tue · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "August 2027",
+   "d": "arriving in Lhasa on Thu 12 Aug 2027 and ending Tue 24 Aug 2027 (Full Moon batch)",
+   "l": "12 Aug → 24 Aug",
+   "s": "Arrive Thu · 13 days",
+   "f": "Full moon at Mansarovar · 17 Aug"
+  },
+  {
+   "k": "lhasa13",
+   "m": "August 2027",
+   "d": "arriving in Lhasa on Wed 25 Aug 2027 and ending Mon 06 Sep 2027",
+   "l": "25 Aug → 6 Sep",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "September 2027",
+   "d": "arriving in Lhasa on Sat 04 Sep 2027 and ending Thu 16 Sep 2027",
+   "l": "4 Sep → 16 Sep",
+   "s": "Arrive Sat · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "September 2027",
+   "d": "arriving in Lhasa on Sat 11 Sep 2027 and ending Thu 23 Sep 2027 (Full Moon batch)",
+   "l": "11 Sep → 23 Sep",
+   "s": "Arrive Sat · 13 days",
+   "f": "Full moon at Mansarovar · 16 Sep"
+  },
+  {
+   "k": "lhasa13",
+   "m": "September 2027",
+   "d": "arriving in Lhasa on Sun 12 Sep 2027 and ending Fri 24 Sep 2027",
+   "l": "12 Sep → 24 Sep",
+   "s": "Arrive Sun · 13 days",
+   "f": ""
+  },
+  {
+   "k": "lhasa13",
+   "m": "September 2027",
+   "d": "arriving in Lhasa on Wed 22 Sep 2027 and ending Mon 04 Oct 2027",
+   "l": "22 Sep → 4 Oct",
+   "s": "Arrive Wed · 13 days",
+   "f": ""
+  }
+ ],
+ "days": [
+  {
+   "n": "1",
+   "t": "Arrival in Kathmandu (1,400 m)",
+   "s": "Airport welcome · 4-star hotel",
+   "meta": [
+    "Airport transfer",
+    "4-star hotel, Kathmandu",
+    "Dinner (by arrival time)"
+   ],
+   "p": "Our representative welcomes you at Tribhuvan International Airport with a rudraksha mala and transfers you to your hotel. After check-in, relax and, depending on your arrival time, attend a short briefing about the pilgrimage."
+  },
+  {
+   "n": "2",
+   "t": "Kathmandu sightseeing & Yatra preparation",
+   "s": "Pashupatinath · Budhanilkantha · Guhyeshwari",
+   "meta": [
+    "Temple darshan",
+    "4-star hotel, Kathmandu",
+    "B · L · D"
+   ],
+   "p": "Visit Pashupatinath Temple, Jal Narayan (Budhanilkantha), home of the Sleeping Vishnu, and Guhyeshwari Temple, a Shakti Peetha of Mata Sati. After dinner, a detailed Yatra briefing covers the journey, high-altitude conditions, safety and final preparations."
+  },
+  {
+   "n": "3",
+   "t": "Kathmandu → Kodari (Tatopani) border → Nyalam",
+   "s": "Into Tibet · 140 km · about 7 hrs",
+   "meta": [
+    "Nepal–China border",
+    "140 km",
+    "2-star hotel, Nyalam"
+   ],
+   "p": "After an early breakfast, drive towards Kodari with Himalayan scenery along the way. Complete Nepal exit formalities, then Chinese immigration and permit checks arranged by the tour team. Once in Tibet, continue by vehicle to Nyalam, check in and rest. Timings depend on border procedures and road conditions."
+  },
+  {
+   "n": "4",
+   "t": "Nyalam → Saga (4,500 m)",
+   "s": "Across the Tibetan Plateau · 236 km",
+   "meta": [
+    "236 km",
+    "Peiku Tso & Gaurishankar views",
+    "3-star hotel, Saga"
+   ],
+   "p": "Drive across the Tibetan Plateau with views of Peiku Tso lake, Gaurishankar Himal and the surrounding ranges, then check in at Saga and rest. This is a big gain in sleeping altitude, so the next day is a full rest day; tell us about any health conditions when you request your quote."
+  },
+  {
+   "n": "5",
+   "t": "Acclimatisation day in Saga (4,500 m)",
+   "s": "Rest & gentle walks",
+   "meta": [
+    "Rest day",
+    "Mansarovar & Kora briefing",
+    "3-star hotel, Saga"
+   ],
+   "p": "Rest in Saga to let your body adjust to the altitude — keep activity light and drink plenty of water. The team briefs you on the journey to Lake Mansarovar and the Kailash Parikrama arrangements."
+  },
+  {
+   "n": "6",
+   "t": "Saga → Lake Mansarovar (4,500 m)",
+   "s": "First darshan · 460 km · about 8 hrs",
+   "meta": [
+    "460 km",
+    "Lake parikrama by vehicle",
+    "Mud house / guesthouse (dormitory)"
+   ],
+   "p": "A long scenic drive through Zhongba and Paryang to the sacred lake. Receive your first darshan of Lake Mansarovar and Mount Kailash, weather permitting, then complete the lake parikrama by vehicle with stops for photographs of Kailash, Mansarovar and Rakshas Tal, and time by the lakeside for prayers."
+  },
+  {
+   "n": "7",
+   "t": "Mansarovar puja & havan → Darchen (4,700 m)",
+   "s": "Holy lake rituals · 40 km",
+   "meta": [
+    "Puja, havan & holy bath",
+    "40 km · 1 hr",
+    "3-star hotel, Darchen"
+   ],
+   "p": "A peaceful morning at the sacred lake for darshan, prayers, puja, havan and meditation, with the chance to take a purifying bath in its holy water. Then a one-hour drive to Darchen, the base of Mount Kailash and the start of the Parikrama."
+  },
+  {
+   "n": "8",
+   "t": "Kora Day 1 — Darchen → Yam Dwar → Diraphuk (5,000 m)",
+   "s": "7 km drive + 12 km trek",
+   "meta": [
+    "7 km drive",
+    "12 km trek",
+    "Guesthouse, Diraphuk (dormitory)"
+   ],
+   "p": "Drive to Yam Dwar, the starting point of the Parikrama, for prayers and darshan, then trek 12 km beside the river, with views of Nandi Kailash, to Diraphuk facing the north face of Mount Kailash. Early next morning, watch the first sunlight turn the peak gold. Pilgrims not doing the Parikrama visit Yam Dwar and wait in Darchen."
+  },
+  {
+   "n": "9",
+   "t": "Kora Day 2 — Dolma La (5,620 m) → Zuthulphuk (4,790 m)",
+   "s": "Hardest day · 22 km · about 10 hrs",
+   "meta": [
+    "22 km trek",
+    "Dolma La 5,620 m",
+    "Guesthouse, Zuthulphuk (dormitory)"
+   ],
+   "p": "The most demanding and significant day of the yatra: a steep 3–4 km climb to Dolma La Pass, the highest point of the journey, then down past sacred Gauri Kund and a 3–4 hour walk along the flat valley to Zuthulphuk, with views of Kailash's east face. Even pilgrims on horseback walk the steepest sections near the pass."
+  },
+  {
+   "n": "10",
+   "t": "Kora Day 3 — Zuthulphuk → Darchen → Saga (4,500 m)",
+   "s": "Parikrama complete · 7 km walk + 500 km drive",
+   "meta": [
+    "7 km walk",
+    "About 500 km drive",
+    "3-star hotel, Saga"
+   ],
+   "p": "Walk the final stretch of the Parikrama from Zuthulphuk to the end point near Darchen, where the vehicle and support team meet you. After breakfast in Darchen, drive on to Saga and rest. Timings depend on trekking progress and road conditions."
+  },
+  {
+   "n": "11",
+   "t": "Saga → Nyalam",
+   "s": "Towards the border · 236 km · about 7 hrs",
+   "meta": [
+    "236 km",
+    "2-star hotel, Nyalam"
+   ],
+   "p": "Retrace the scenic plateau route east to Nyalam, with stops for meals and rest, and prepare for the next day's border crossing into Nepal."
+  },
+  {
+   "n": "12",
+   "t": "Nyalam → Kodari border → Kathmandu (1,400 m)",
+   "s": "Back to Nepal · 145 km · about 7 hrs",
+   "meta": [
+    "China–Nepal border",
+    "145 km",
+    "4-star hotel, Kathmandu"
+   ],
+   "p": "Drive to Kodari, complete Chinese exit formalities and cross into Nepal. After Nepal immigration, meet the Nepal-side vehicle and continue to Kathmandu. Travel time depends on border procedures, road and weather conditions."
+  },
+  {
+   "n": "13",
+   "t": "Departure from Kathmandu",
+   "s": "Airport transfer",
+   "meta": [
+    "Airport drop",
+    "Breakfast (by flight time)"
+   ],
+   "p": "Transfer to Tribhuvan International Airport for your onward flight, marking the end of your sacred yatra. Please keep your flight plans flexible, as delays on the return journey can affect departure arrangements. Om Namah Shivaya."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can British citizens and UK residents join the Kailash Mansarovar Yatra?",
+   "a": "Yes. There is no lottery or government selection. British and Indian passport holders, including British citizens with OCI cards, can enquire about eligible 2027 departures, provided they are medically fit (Indian passports up to age 70). Tibet permits remain subject to approval, and we confirm the departure for your passport in your written quote."
+  },
+  {
+   "q": "How do I get to Kathmandu from the UK?",
+   "a": "Fly from London Heathrow, Manchester or Birmingham to Kathmandu (KTM) with one stop in Doha, Dubai, Istanbul or Delhi — about 14–18 hours in total. Arrive on Day 1 of your batch; we meet you at Tribhuvan International Airport and drop you back on the last day. Choose flexible fares and don&#x27;t book non-refundable tickets until we confirm your Tibet permit."
+  },
+  {
+   "q": "Which visas do I need from the UK?",
+   "a": "British passport holders get a Nepal tourist visa on arrival at Kathmandu airport. For Tibet, we process the Kailash permits and guide you through the Chinese visa, from the UK or in Kathmandu (arrive at least 7 working days early). An Indian visa or OCI card is only needed for the helicopter and jeep tours, which start in Lucknow."
+  },
+  {
+   "q": "How do I pay, and in which currency?",
+   "a": "Prices are set in US dollars; the £ amounts on this page are approximate. Your written quote gives the total in USD and how to pay through our official payment channels. In Tibet only Chinese yuan is accepted, so bring US dollar cash and exchange it in Nepal."
+  },
+  {
+   "q": "When is the best time to do the Kailash yatra?",
+   "a": "The yatra season runs from May to September — outside it, snow closes the high passes and the Tibet border routes. June and September usually have the most settled weather; July and August are the busiest months, so book 2–3 months ahead for those."
+  },
+  {
+   "q": "Are there any extra costs during the yatra?",
+   "a": "Plan for flights to your starting city (Kathmandu, Lucknow or Lhasa), travel insurance with high-altitude evacuation cover, the Chinese visa fee (not included in any package), a Nepal visa on arrival in Kathmandu where needed (about USD 35), a personal horse (approx. RMB 2,700 / USD 385 for the 3-day Kora) or porter (approx. RMB 1,500 / USD 215), rescue ambulance on the Kora (approx. RMB 500–800), Astapath or Tirthapuri visits (approx. RMB 500 / USD 70 each), Potala Palace (RMB 200) and Jokhang (RMB 90) tickets on the Lhasa route, extra nights caused by weather or border delays, and tips and personal expenses. Carry cash: card and ATM facilities are limited, and currencies other than US dollars are not accepted in Tibet, so exchange money into Chinese yuan in Nepal."
+  },
+  {
+   "q": "What if I cancel, my permit is refused, or the border route changes?",
+   "a": "The booking advance of USD 300 per person is non-refundable. Once the Kailash permit has been issued, the cancellation charge is USD 500 per person; within 5 days before the departure date it is 70% of the total package price; and on the departure day or for a no-show it is 100%. Government fees, visa charges, permit fees, hotel deposits, transport bookings and other committed expenses are non-refundable, and there is no refund for unused services or for leaving the yatra early. If a visa is rejected, delayed or not issued at the final stage, extra accommodation, meals and transport in Kathmandu are paid by the traveller. If a border closure changes the route, or we have to cancel a departure, we explain your options in writing and any refund follows your booking agreement. The full terms are in our booking &amp; cancellation policy."
+  },
+  {
+   "q": "How fit do I need to be? I have never trekked before.",
+   "a": "The yatra is moderate to challenging mainly because of altitude, not technical difficulty, with several hours of walking a day on the Kora. Start 2–3 months before with regular cardio (walking, jogging or cycling), add leg and core strength work, and practise short hikes with a backpack. Get a doctor's clearance for high altitude."
+  },
+  {
+   "q": "Is it safe? What if I get altitude sickness?",
+   "a": "Altitude sickness can affect anyone above about 3,000 m — watch for headache, dizziness, nausea, breathlessness or poor sleep. Our itineraries include acclimatisation stops, the team carries an emergency oxygen cylinder, pulse oximeter, blood-pressure machine and first-aid kit, and guides check on pilgrims daily. Discuss altitude medication such as acetazolamide (Diamox) with your doctor before you travel, and bring your regular medicines. Mild symptoms need rest and water; severe ones mean immediate descent and medical care. Emergency evacuation is not included in the tour price (a charter helicopter from the border costs about USD 1,700), so we strongly recommend insurance that covers high-altitude trekking and evacuation."
+  },
+  {
+   "q": "Is there an age limit?",
+   "a": "For NRI, OCI and foreign passport holders there is no minimum or maximum age, provided you are medically fit. For Indian passport holders the maximum age is 70, with no minimum. Indian pilgrims over 70 may be reviewed under strict conditions set by the Chinese and Tibetan authorities, which can include medical reports and a refundable security deposit. Children of any age can travel with their family."
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "TravelAgency",
+    "@id": "#agency",
+    "name": "Kailash Trip Planner",
+    "telephone": "+977-9714659001",
+    "url": "https://kailashtripplanner.com",
+    "foundingDate": "2008",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Sifal-07",
+     "addressLocality": "Kathmandu",
+     "addressCountry": "NP"
+    },
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": "4.9",
+     "bestRating": "5",
+     "reviewCount": "120"
+    }
+   },
+   {
+    "@type": "TouristTrip",
+    "name": "Kailash Mansarovar Yatra 2027 — Overland via Tatopani (13 Days) Ex. Kathmandu",
+    "description": "13-day overland Kailash Mansarovar Yatra from Kathmandu via the Tatopani (Kodari) border, Nyalam and Saga, with Mansarovar rituals and the 3-day Kailash Parikrama.",
+    "provider": {
+     "@id": "#agency"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": "2500",
+     "priceCurrency": "USD",
+     "description": "Per person, twin sharing"
+    }
+   },
+   {
+    "@type": "TouristTrip",
+    "name": "Kailash Mansarovar Yatra 2027 — Helicopter (10 Days) Ex. Lucknow",
+    "description": "Lucknow – Nepalgunj – Simikot, helicopter to Hilsa, Taklakot, Lake Mansarovar and the 3-day Kailash Parikrama.",
+    "provider": {
+     "@id": "#agency"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": "3000",
+     "priceCurrency": "USD",
+     "description": "Per person, twin sharing"
+    }
+   },
+   {
+    "@type": "TouristTrip",
+    "name": "Kailash Mansarovar Yatra 2027 — 4WD Jeep (10 Days) Ex. Lucknow",
+    "description": "Lucknow – Nepalgunj – Simikot, 4WD jeep to Hilsa, Taklakot, Lake Mansarovar and the 3-day Kailash Parikrama.",
+    "provider": {
+     "@id": "#agency"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": "2500",
+     "priceCurrency": "USD",
+     "description": "Per person, twin sharing"
+    }
+   },
+   {
+    "@type": "TouristTrip",
+    "name": "Kailash Mansarovar Yatra 2027 via Lhasa (12 Days)",
+    "description": "Lhasa – Shigatse – Saga – Lake Mansarovar – 3-day Kailash Parikrama – Lhasa, with Potala Palace and Jokhang Temple.",
+    "provider": {
+     "@id": "#agency"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": "3300",
+     "priceCurrency": "USD",
+     "description": "Per person, twin sharing"
+    }
+   },
+   {
+    "@type": "TouristTrip",
+    "name": "Kailash Mansarovar Yatra 2027 via Lhasa with North Everest Base Camp (13 Days)",
+    "description": "Lhasa – Shigatse – Tingri – North Everest Base Camp – Saga – Lake Mansarovar – 3-day Kailash Parikrama – Lhasa.",
+    "provider": {
+     "@id": "#agency"
+    },
+    "offers": {
+     "@type": "Offer",
+     "price": "3550",
+     "priceCurrency": "USD",
+     "description": "Per person, twin sharing"
+    }
+   },
+   {
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Can British citizens and UK residents join the Kailash Mansarovar Yatra?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. There is no lottery or government selection. British and Indian passport holders, including British citizens with OCI cards, can enquire about eligible 2027 departures, provided they are medically fit (Indian passports up to age 70). Tibet permits remain subject to approval, and we confirm the departure for your passport in your written quote."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I get to Kathmandu from the UK?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Fly from London Heathrow, Manchester or Birmingham to Kathmandu (KTM) with one stop in Doha, Dubai, Istanbul or Delhi — about 14–18 hours in total. Arrive on Day 1 of your batch; we meet you at Tribhuvan International Airport and drop you back on the last day. Choose flexible fares and don't book non-refundable tickets until we confirm your Tibet permit."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Which visas do I need from the UK?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "British passport holders get a Nepal tourist visa on arrival at Kathmandu airport. For Tibet, we process the Kailash permits and guide you through the Chinese visa, from the UK or in Kathmandu (arrive at least 7 working days early). An Indian visa or OCI card is only needed for the helicopter and jeep tours, which start in Lucknow."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I pay, and in which currency?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Prices are set in US dollars; the £ amounts on this page are approximate. Your written quote gives the total in USD and how to pay through our official payment channels. In Tibet only Chinese yuan is accepted, so bring US dollar cash and exchange it in Nepal."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "When is the best time to do the Kailash yatra?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The yatra season runs from May to September — outside it, snow closes the high passes and the Tibet border routes. June and September usually have the most settled weather; July and August are the busiest months, so book 2–3 months ahead for those."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Are there any extra costs during the yatra?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Plan for flights to your starting city (Kathmandu, Lucknow or Lhasa), travel insurance with high-altitude evacuation cover, the Chinese visa fee (not included in any package), a Nepal visa on arrival in Kathmandu where needed (about USD 35), a personal horse (approx. RMB 2,700 / USD 385 for the 3-day Kora) or porter (approx. RMB 1,500 / USD 215), rescue ambulance on the Kora (approx. RMB 500–800), Astapath or Tirthapuri visits (approx. RMB 500 / USD 70 each), Potala Palace (RMB 200) and Jokhang (RMB 90) tickets on the Lhasa route, extra nights caused by weather or border delays, and tips and personal expenses. Carry cash: card and ATM facilities are limited, and currencies other than US dollars are not accepted in Tibet, so exchange money into Chinese yuan in Nepal."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What if I cancel, my permit is refused, or the border route changes?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The booking advance of USD 300 per person is non-refundable. Once the Kailash permit has been issued, the cancellation charge is USD 500 per person; within 5 days before the departure date it is 70% of the total package price; and on the departure day or for a no-show it is 100%. Government fees, visa charges, permit fees, hotel deposits, transport bookings and other committed expenses are non-refundable, and there is no refund for unused services or for leaving the yatra early. If a visa is rejected, delayed or not issued at the final stage, extra accommodation, meals and transport in Kathmandu are paid by the traveller. If a border closure changes the route, or we have to cancel a departure, we explain your options in writing and any refund follows your booking agreement. The full terms are in our booking & cancellation policy."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How fit do I need to be? I have never trekked before.",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The yatra is moderate to challenging mainly because of altitude, not technical difficulty, with several hours of walking a day on the Kora. Start 2–3 months before with regular cardio (walking, jogging or cycling), add leg and core strength work, and practise short hikes with a backpack. Get a doctor's clearance for high altitude."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is it safe? What if I get altitude sickness?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Altitude sickness can affect anyone above about 3,000 m — watch for headache, dizziness, nausea, breathlessness or poor sleep. Our itineraries include acclimatisation stops, the team carries an emergency oxygen cylinder, pulse oximeter, blood-pressure machine and first-aid kit, and guides check on pilgrims daily. Discuss altitude medication such as acetazolamide (Diamox) with your doctor before you travel, and bring your regular medicines. Mild symptoms need rest and water; severe ones mean immediate descent and medical care. Emergency evacuation is not included in the tour price (a charter helicopter from the border costs about USD 1,700), so we strongly recommend insurance that covers high-altitude trekking and evacuation."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is there an age limit?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "For NRI, OCI and foreign passport holders there is no minimum or maximum age, provided you are medically fit. For Indian passport holders the maximum age is 70, with no minimum. Indian pilgrims over 70 may be reviewed under strict conditions set by the Chinese and Tibetan authorities, which can include medical reports and a refundable security deposit. Children of any age can travel with their family."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "inc": [
+  "Tibet permits & entry fees",
+  "Hotels & guesthouses",
+  "Pure veg meals · B, L, D",
+  "All ground transport",
+  "Tibetan guide & ground support",
+  "Oxygen, oximeter & first aid",
+  "Nepalese guide, cook & Sherpa crew",
+  "Puja & hawan at Mansarovar",
+  "Yatra kit — down jacket, cap, bags, rudraksha mala",
+  "Park fees & govt. taxes"
+ ],
+ "cancel": [
+  "At booking — USD 300 advance per person, non-refundable",
+  "After the Kailash permit is issued — USD 500 per person",
+  "Within 5 days of departure — 70% of the total package price",
+  "On the departure day or no-show — 100% of the package price",
+  "Government, visa and permit fees, hotel deposits and other committed costs are non-refundable",
+  "No refund for unused services, leaving early or not completing the Yatra",
+  "Visa rejected or delayed — extra Kathmandu hotel, meals and transport are paid by the traveller",
+  "Border closure, route change or a departure we cancel — we explain your options in writing; refunds follow your booking agreement"
+ ],
+ "groups": [
+  "group-kora-path",
+  "group-kailash-view",
+  "group-mansarovar",
+  "certificate",
+  "group-celebration",
+  "group-kora-valley",
+  "group-plateau",
+  "group-kerung"
+ ],
+ "vids": [
+  [
+   "cZRyoTFHj7Y",
+   "Maya Devi Shrestha"
+  ],
+  [
+   "fx_ys4LJygM",
+   "Sunita Sharma"
+  ],
+  [
+   "1lx_jCBKT_g",
+   "Arun Subedi"
+  ],
+  [
+   "waQKXur6yaM",
+   "Milena Noach"
+  ]
+ ],
+ "vidplaces": [
+  [
+   "Maya Devi Shrestha",
+   "Nepal"
+  ],
+  [
+   "Sunita Sharma",
+   "India"
+  ],
+  [
+   "Arun Subedi",
+   "Nepal"
+  ],
+  [
+   "Milena Noach",
+   "Costa Rica"
+  ]
+ ]
+}
