@@ -2,26 +2,20 @@
 
 ## Events pushed to the GTM dataLayer (container GTM-5ZDQ4GC4)
 
-Every event carries: `landing_country` (UK), `enquiry_ref`, `click_id` + `click_id_type`
-(the Google Ads gclid / gbraid / wbraid, kept for 90 days), `passport`, `route`, `month`,
-`pilgrims`, `departure`. The page also pushes `page_version: uk-v3` on load.
+Every event carries `landing_country` (UK), `enquiry_ref`, and `click_id` + `click_id_type`
+(Google Ads gclid / gbraid / wbraid, kept 90 days). The page pushes `page_version: uk-v4` on load.
 
 | Event | When it fires | Extra fields |
 |---|---|---|
-| `quote_cta_click` | A "Get My Personalised Yatra Quote" button is clicked | `cta_location`: hero, price, final, sticky |
-| `quote_start` | The first quote question is answered | `first_step` |
-| `quote_step_completed` | Each quote question is answered | `step`, `value` |
-| `quote_form_completed` | All four questions answered (summary shown) — **main lead micro-conversion** | `route_price_usd` |
-| `whatsapp_click` | A WhatsApp button is clicked — **primary conversion** | `cta_location`: quote_result, header |
+| `chat_cta_click` | A button that points to the Typebot concierge | `cta_location` |
+| `chat_engaged` | The visitor answers the Typebot for the first time — **primary lead signal** | |
+| `whatsapp_click` | Any WhatsApp button or a departure date | `cta_location`, `departure` |
 | `call_click` | A phone number is tapped | `cta_location` |
-| `departure_selected` | A departure date is tapped | `source`: quote_result or dates |
-| `package_selected` | "Get a quote" on another route | `source` |
-| `quote_edit` | "Change answers" | |
+| `passport_tab` | Passport switch used | `passport` |
 | `month_tab`, `itinerary_expand`, `faq_open`, `video_play`, `pdf_download` | Engagement | |
 
-Suggested Google Ads setup: `whatsapp_click` with `cta_location = quote_result` as the
-primary conversion; `quote_form_completed`, `call_click` and other `whatsapp_click`s as
-secondary conversions.
+Suggested Google Ads setup: `chat_engaged` and `whatsapp_click` as primary conversions,
+`call_click` as secondary.
 
 ## Matching real WhatsApp enquiries to ad clicks
 
