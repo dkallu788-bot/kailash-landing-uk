@@ -81,12 +81,15 @@
   const tourCodes = {'Kathmandu overland':'road','Helicopter-assisted':'heli','4WD jeep via Hilsa':'jeep','Via Lhasa':'lhasa'};
   const placements = {enquiry_form:'planner', closing:'end', mobile_sticky:'mobile'};
   const event = (name, fields = {}) => dataLayer.push({
-    event: name, market: 'UK', landing_page: 'uk_2027',
+    event: name, market: 'UK', landing_country: 'UK', landing_page: 'uk_2027',
     tour: tourCodes[select.value] || 'custom',
     click_id: adClick.id || '', click_id_type: adClick.type || '',
     placement: placements[fields.cta_position] || fields.cta_position || '',
     ...fields, enquiry_ref: id
   });
+  // Campaign links (?tour=tat|heli|jeep|lhasa) preselect their advertised route.
+  const campaignRoute = {tat:'Kathmandu overland', road:'Kathmandu overland', heli:'Helicopter-assisted', jeep:'4WD jeep via Hilsa', lhasa:'Via Lhasa'}[params.get('tour')];
+  if (campaignRoute) select.value = campaignRoute;
   select.addEventListener('input', () => event('package_selected'));
   form.elements.month.addEventListener('change', () => {
     const month = form.elements.month.selectedIndex;
