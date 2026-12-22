@@ -12,6 +12,50 @@
   const campaign = (params.get('utm_campaign') || '').slice(0,100);
   const source = (params.get('utm_source') || (params.has('gclid') ? 'google_ads' : '')).slice(0,60);
   const clean = s => String(s || '').replace(/[\r\n]/g, ' ').trim();
+  const contact = document.querySelector('#contact-request');
+  const fields = contact.elements;
+  const result = contact.querySelector('.contact-result');
+  const submitLabel = contact.querySelector('[type=submit] span');
+  function showContactMethod() {
+    for (const input of [fields.phone, fields.email]) {
+      input.disabled = input.name !== fields.method.value;
+      input.closest('label').hidden = input.disabled;
+    }
+    submitLabel.textContent = fields.phone.disabled ? 'Request an email' : 'Request a callback';
+  }
+  contact.querySelectorAll('[name=method]').forEach(option => option.addEventListener('change', showContactMethod));
+  window.addEventListener('pageshow', showContactMethod);
+  showContactMethod();
+  fields.phone.addEventListener('input', () => fields.phone.setCustomValidity(''));
+  contact.addEventListener('submit', e => {
+    e.preventDefault();
+    const byPhone = fields.method.value === 'phone';
+    const destination = fields[fields.method.value].value.trim();
+    if (byPhone && !/^\+?\d{7,15}$/.test(destination.replace(/[\s().-]/g, ''))) {
+      fields.phone.setCustomValidity('Enter a phone number with 7 to 15 digits, including the country code if outside the UK.');
+      fields.phone.reportValidity();
+      return;
+    }
+    const recipient = result.querySelector('b').textContent;
+    const subject = 'UK Kailash Yatra 2027 – ' + (byPhone ? 'Callback request' : 'Email enquiry');
+    const message = [
+      'Namaste, I am interested in the 2027 Kailash Mansarovar Yatra from the UK.',
+      byPhone ? 'Please call me on ' + destination + '.' : 'Please email me at ' + destination + '.',
+      'Name: ' + clean(fields.fullName.value),
+      'Enquiry ref: ' + id
+    ].join('\r\n');
+    result.querySelector('.contact-draft').textContent = message;
+    result.hidden = false;
+    result.querySelector('button').focus();
+    event('email_draft_opened', {cta_position:'hero', contact_preference:fields.method.value});
+    window.location.href = 'mailto:' + recipient + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
+  });
+  result.querySelector('button').addEventListener('click', () => {
+    result.hidden = true;
+    result.querySelector('.contact-draft').textContent = '';
+    fields.fullName.focus();
+  });
+
   const id = 'KTP-UK-' + (crypto.randomUUID ? crypto.randomUUID().slice(0,8).toUpperCase() : Math.random().toString(36).slice(2,10).toUpperCase());
   const attribution = () => [source ? 'Source: ' + clean(source) : '', campaign ? 'Campaign: ' + clean(campaign) : ''].filter(Boolean).join('\n');
   const link = message => 'https://wa.me/' + phone + '?text=' + encodeURIComponent(message);
