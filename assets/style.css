@@ -455,18 +455,13 @@ html{scroll-padding-top:76px}
 }
 @media(max-width:760px){
   .hero{display:block;background:#0d273e}
-  .hero-layout{display:block;padding-bottom:28px}
+  .hero-layout{display:block}
   .hero .vista{height:clamp(290px,72vw,430px);object-position:78% 0}
   .hero:after{background:linear-gradient(180deg,transparent 32px,#0d273e85 118px,#0d273e clamp(285px,71vw,425px))}
-  .hero-layout .intro,.contact-card{max-width:510px;margin:0 auto}
+  .hero-layout .intro{max-width:510px;margin:0 auto}
   .hero .intro h1{font-size:min(8.5vw,3.2rem)}
   .hero-layout .actions{max-width:none}
-  .contact-card{padding:22px 20px 17px}
-  .contact-card:has(.contact-result:not([hidden])){margin:0 auto}
-}
-@media(max-width:360px){
-  .contact-card{padding:20px 15px 16px}
-  .contact-card h2{font-size:1.4rem}
+  .hero-layout .contact-card{display:none}
 }
 @media(min-width:691px) and (max-width:760px){
   .hero-layout .intro{padding:200px 0 26px}
