@@ -81,8 +81,8 @@ header .btn.wa,.mobilebar .btn.wa,.final .btn.wa{animation:ring 3.2s ease-out 2.
 .routesGrid article img{transition:transform 1s var(--ease)}
 .routesGrid article:hover img{transform:scale(1.07)}
 .routesGrid article.picked{border-color:#067958;box-shadow:0 0 0 2px #067958,0 18px 36px rgba(6,121,88,.18)}
-.pickrow button{transition:background .2s,transform .25s var(--spring)}
-.pickrow button:hover{transform:translateY(-2px)}
+.pickrow .route-wa{transition:background .2s,transform .25s var(--spring)}
+.pickrow .route-wa:hover{transform:translateY(-2px)}
 
 /* itinerary timeline */
 .stages{position:relative}

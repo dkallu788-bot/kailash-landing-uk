@@ -104,13 +104,16 @@
     a.rel = 'noopener noreferrer';
     a.addEventListener('click', () => event('whatsapp_click', {cta_position:a.dataset.position || 'other',enquiry_method:'direct'}));
   });
-  document.querySelectorAll('[data-route]').forEach(button => {
-    button.addEventListener('click', () => {
-      select.value=button.dataset.route;
+  const routeMessage = title => ['Namaste, I am interested in Kailash Mansarovar Yatra 2027 from the UK.', '', 'Route: ' + title, '', 'Please send me the detailed day-by-day itinerary, the available 2027 departure dates and a quote in GBP.', 'Enquiry ref: ' + id, attribution()].filter((s,i)=>s||i===1||i===3).join('\n');
+  document.querySelectorAll('a[data-route]').forEach(a => {
+    a.href = link(routeMessage(a.closest('article').querySelector('h3').textContent.trim()));
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.addEventListener('click', () => {
+      select.value=a.dataset.route;
       select.dispatchEvent(new Event('input',{bubbles:true}));
       event('route_selected', {route:select.value});
-      document.querySelector('#enquire').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
-      setTimeout(()=>form.elements.name.focus({preventScroll:true}), 300);
+      event('whatsapp_click', {cta_position:'route_card',enquiry_method:'route',route:select.value});
     });
   });
   form.addEventListener('input', () => {
