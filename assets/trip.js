@@ -16,32 +16,45 @@
   const fields = contact.elements;
   const result = contact.querySelector('.contact-result');
   const submitLabel = contact.querySelector('[type=submit] span');
+  const plannerMonths = document.querySelectorAll('#lead-form [name=month] option:not([value=""])');
+  fields.month.append(...Array.from(plannerMonths, option => option.cloneNode(true)));
   function showContactMethod() {
-    for (const input of [fields.phone, fields.email]) {
-      input.disabled = input.name !== fields.method.value;
-      input.closest('label').hidden = input.disabled;
-    }
-    submitLabel.textContent = fields.phone.disabled ? 'Request an email' : 'Request a callback';
+    const byPhone = fields.method.value === 'phone';
+    fields.email.disabled = byPhone;
+    fields.email.closest('label').hidden = byPhone;
+    fields.whatsapp.required = byPhone;
+    contact.querySelector('.optional').hidden = byPhone;
+    submitLabel.textContent = byPhone ? 'Request a callback' : 'Request an email';
   }
   contact.querySelectorAll('[name=method]').forEach(option => option.addEventListener('change', showContactMethod));
   window.addEventListener('pageshow', showContactMethod);
   showContactMethod();
-  fields.phone.addEventListener('input', () => fields.phone.setCustomValidity(''));
+  function whatsappNumber(value) {
+    const number = value.replace(/[\s().-]/g, '').replace(/^00/, '+');
+    if (number.startsWith('+')) return number.replace(/^\+440/, '+44');
+    if (/^44\d{10}$/.test(number)) return '+' + number;
+    return '+44' + number.replace(/^0/, '');
+  }
+  fields.whatsapp.addEventListener('input', () => fields.whatsapp.setCustomValidity(''));
   contact.addEventListener('submit', e => {
     e.preventDefault();
     const byPhone = fields.method.value === 'phone';
-    const destination = fields[fields.method.value].value.trim();
-    if (byPhone && !/^\+?\d{7,15}$/.test(destination.replace(/[\s().-]/g, ''))) {
-      fields.phone.setCustomValidity('Enter a phone number with 7 to 15 digits, including the country code if outside the UK.');
-      fields.phone.reportValidity();
+    const rawNumber = fields.whatsapp.value.trim();
+    const whatsapp = rawNumber ? whatsappNumber(rawNumber) : '';
+    const numberPattern = whatsapp.startsWith('+44') ? /^\+44[1-9]\d{9}$/ : /^\+[1-9]\d{6,14}$/;
+    if ((byPhone || whatsapp) && !numberPattern.test(whatsapp)) {
+      fields.whatsapp.setCustomValidity('Enter a UK number such as 07700 900123, or an international number with its country code.');
+      fields.whatsapp.reportValidity();
       return;
     }
     const recipient = result.querySelector('b').textContent;
     const subject = 'UK Kailash Yatra 2027 – ' + (byPhone ? 'Callback request' : 'Email enquiry');
     const message = [
       'Namaste, I am interested in the 2027 Kailash Mansarovar Yatra from the UK.',
-      byPhone ? 'Please call me on ' + destination + '.' : 'Please email me at ' + destination + '.',
+      byPhone ? 'Please call me on my WhatsApp number.' : 'Please email me at ' + fields.email.value.trim() + '.',
       'Name: ' + clean(fields.fullName.value),
+      'Preferred travel month: ' + fields.month.value,
+      ...(whatsapp ? ['WhatsApp number: ' + whatsapp] : []),
       'Enquiry ref: ' + id
     ].join('\r\n');
     result.querySelector('.contact-draft').textContent = message;

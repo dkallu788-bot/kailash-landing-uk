@@ -82,11 +82,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <label class="contact-field">Full name
         <input name="fullName" placeholder="Your name" autocomplete="section-contact name" required maxlength="100" pattern=".*\S.*">
       </label>
-      <label class="contact-field">Phone number
-        <input name="phone" type="tel" placeholder="e.g. 07700 900123" autocomplete="section-contact tel" maxlength="25" required>
+      <label class="contact-field">Preferred travel month
+        <select name="month" required>
+          <option value="">Choose month</option>
+        </select>
       </label>
       <label class="contact-field" hidden>Email address
         <input name="email" type="email" placeholder="you@example.com" autocomplete="section-contact email" maxlength="254" disabled required>
+      </label>
+      <label class="contact-field">WhatsApp number (+44) <span class="optional" hidden>(optional)</span>
+        <input name="whatsapp" type="tel" placeholder="+44 7700 900123" autocomplete="section-contact tel" maxlength="25" required>
       </label>
       <button class="btn gold" type="submit"><span>Request a callback</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
       <p class="contact-note">Opens your email app. Press Send to reach us.</p>
