@@ -309,7 +309,6 @@ html{scroll-padding-top:76px}
 }
 
 /* 2027 enquiry and itinerary */
-.hero-caption{position:absolute;bottom:20px;right:6.25%;font-size:.8rem;color:white;text-shadow:0 1px 4px #071d30}
 .icon{flex:none}
 .btn{text-align:center}
 .dark{background:var(--ink);color:white}
@@ -320,8 +319,10 @@ html{scroll-padding-top:76px}
 .quoteTitle .contact-mini{position:absolute;right:0;top:50%;transform:translateY(-50%);margin:0}
 .contact-mini small{display:block}
 .contact-mini strong{color:var(--ink)}
-.initials,.operator-contacts .icon{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:50%;background:#fbefd7;color:#805610;font-weight:bold}
-.operator-contacts .icon{padding:9px;background:#daeee6;color:var(--green)}
+.representative-photo,.operator-contacts .icon{width:56px;height:56px;flex:none;border-radius:50%}
+.representative-photo{overflow:hidden}
+.representative-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;transform:scale(2.15);transform-origin:50% 33%}
+.operator-contacts .icon{padding:13px;background:#daeee6;color:var(--green)}
 .control>span span{color:#ab431b}
 .control input{width:100%;height:50px;padding:12px;margin-top:8px;border-radius:8px;color:inherit;background:white;border:1px solid #c9d4d9;font:400 1rem DM,Arial,sans-serif}
 .form-status{padding:14px 18px;background:#eff6f3;border-radius:9px;margin-top:18px;color:#125944}
@@ -378,7 +379,6 @@ html{scroll-padding-top:76px}
  .factGrid .icon{width:28px}
 }
 @media(max-width:690px){
- .hero-caption{top:10px;bottom:auto;right:4.5%;font-size:.7rem;background:#061a2e8c;border-radius:4px;padding:2px 7px}
  .routesGrid article{display:flex}
  .routesGrid img{height:auto}
  .quoteTitle{padding:0}
@@ -400,6 +400,7 @@ html{scroll-padding-top:76px}
  .footer-bottom{gap:4px}
 }
 @media(max-width:380px){
+ .representative-photo,.operator-contacts .icon{width:46px;height:46px}
  .mobilebar .btn{padding-inline:6px;font-size:.83rem;gap:6px}
  .nav .btn{gap:5px}
  .operator-contacts a{font-size:.88rem}
