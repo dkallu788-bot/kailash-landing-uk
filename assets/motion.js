@@ -7,14 +7,14 @@ const touch=matchMedia('(hover:none)').matches;
 
 /* reading progress + sticky header + parallax + mobile bar */
 const bar=document.createElement('div');bar.className='progress';document.body.prepend(bar);
-const header=$('header'),hero=$('.hero'),vista=$('.hero .vista'),mobilebar=$('.mobilebar');
-let lastY=0,ticking=false;
+const header=$('header'),hero=$('.hero'),vista=$('.hero .vista');
+let ticking=false;
 function onScroll(){
   const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
   bar.style.transform='scaleX('+(max>0?y/max:0)+')';
   header.classList.toggle('scrolled',y>24);
   if(!calm&&vista&&y<hero.offsetHeight)vista.style.setProperty('--parallax',(y*.28).toFixed(1)+'px');
-  lastY=y;ticking=false; // the mobile WhatsApp bar always stays visible (audit: keep the main CTA in view)
+  ticking=false;
 }
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
 onScroll();
@@ -33,67 +33,52 @@ if(!calm&&hero){
     m.appendChild(d);
   }
   hero.appendChild(m);
-  const cue=document.createElement('a');cue.className='scrollcue';cue.href='#dates';cue.setAttribute('aria-label','Scroll to dates and prices');hero.appendChild(cue);
+  const cue=document.createElement('a');cue.className='scrollcue';cue.href='#enquire';cue.setAttribute('aria-label','Scroll to the enquiry form');hero.appendChild(cue);
 }
 
 /* scroll reveals (with stagger) */
 function mark(sel,cls='',step=0){$$(sel).forEach((el,i)=>{el.classList.add('rv');if(cls)el.classList.add(...cls.split(' '));if(step)el.style.setProperty('--d',(i*step).toFixed(2)+'s')})}
 function markGroups(parent,child,cls='',step=.09){$$(parent).forEach(p=>[...p.querySelectorAll(child)].forEach((el,i)=>{el.classList.add('rv');if(cls)el.classList.add(...cls.split(' '));el.style.setProperty('--d',(i*step).toFixed(2)+'s')}))}
-mark('main .kicker');mark('main section h2:not(#gallery-title):not(#notice-title)');
-mark('.quoteTitle p');mark('.planner','zoom');mark('#dates .rate');
+mark('main .kicker,main h2');
+mark('.quoteTitle h2+p');mark('.planner','zoom');
 markGroups('.factGrid',':scope>div','',.1);
-markGroups('.features','span','',.08);
-markGroups('.choices','article','',.08);
 markGroups('.routesGrid','article','',.12);
-mark('#packages .rate');
-mark('.journey .split>div:first-child>p');mark('.scene','img');
-mark('.stages');markGroups('.stages','details','left',.08);
-markGroups('.lists','li','',.06);mark('.lists h3');mark('.terms','zoom');mark('#included>p');
-mark('.team p');mark('.founder','left');mark('.teamphoto','img');
-mark('.stories>div:first-child p');markGroups('.stories','.film','zoom',.12);
-mark('.faq>div:first-child p');mark('.faq .pdf');markGroups('.faq>div:last-child','details','',.05);
-mark('.final p');mark('.final .btn','zoom');mark('.final .adjust');
+mark('.routeSection .rate');
+mark('.scene,.teamphoto','img');
+mark('.stages');markGroups('.stages','li','left',.08);
+markGroups('.lists','li','',.06);mark('.lists h3');
+markGroups('.practical-cards','article','',.06);
+mark('.team p:not(.kicker)');
+markGroups('.accordion','details','',.05);
+mark('.final .btn','zoom');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.06});
 $$('.rv').forEach(el=>calm?el.classList.add('in'):io.observe(el));
 // reveal anything already above the fold straight away
 requestAnimationFrame(()=>$$('.rv').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*.92)el.classList.add('in')}));
 
 /* planner: live feedback as details are chosen */
-const planner=$('#inquiry'),schedule=$('.schedule'),cost=$('#cost'),cta=$('[data-wa="planner"]');
+const planner=$('#lead-form');
 function plannerState(){
-  $$('.control').forEach(c=>{const s=c.querySelector('select');c.classList.toggle('filled',!!(s&&s.value))});
-  cta&&cta.classList.toggle('ready',!!(document.getElementById('passport').value&&document.getElementById('party').value));
+  $$('.control').forEach(c=>c.classList.toggle('filled',!!c.querySelector('input,select').value.trim()));
+  planner.querySelector('.wa').classList.toggle('ready',planner.matches(':valid'));
+  const route=$('#route-select').value;
+  $$('.routesGrid article').forEach(card=>card.classList.toggle('picked',card.querySelector('[data-route]').dataset.route===route));
 }
-let lastCost=cost?cost.textContent:'';
-planner&&planner.addEventListener('change',()=>{
-  setTimeout(()=>{
-    plannerState();
-    if(!calm){schedule.classList.remove('flash');void schedule.offsetWidth;schedule.classList.add('flash')}
-    if(cost&&cost.textContent!==lastCost&&!calm){cost.classList.remove('tick');void cost.offsetWidth;cost.classList.add('tick')}
-    lastCost=cost?cost.textContent:'';
-    const t=document.getElementById('tour').value;
-    $$('.routesGrid article').forEach(a=>a.classList.toggle('picked',!!a.querySelector('[data-pick="'+t+'"]')));
-  },0);
-});
+planner.addEventListener('input',plannerState);
 plannerState();
-$$('[data-pick]').forEach(b=>b.addEventListener('click',()=>setTimeout(()=>{
-  plannerState();
-  if(!calm){planner.animate([{transform:'scale(1)'},{transform:'scale(1.015)'},{transform:'scale(1)'}],{duration:600,easing:'ease-out'})}
-  const t=document.getElementById('tour').value;$$('.routesGrid article').forEach(a=>a.classList.toggle('picked',!!a.querySelector('[data-pick="'+t+'"]')));
-},0)));
 
 /* gentle 3D tilt on cards (mouse only) */
 if(!calm&&!touch){
-  $$('.routesGrid article,.film').forEach(card=>{
+  $$('.routesGrid article').forEach(card=>{
     card.addEventListener('pointermove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
       card.style.setProperty('--ry',(x*7).toFixed(2)+'deg');card.style.setProperty('--rx',(-y*7).toFixed(2)+'deg')});
     card.addEventListener('pointerleave',()=>{card.style.setProperty('--ry','0deg');card.style.setProperty('--rx','0deg')});
   });
 }
 
-/* smooth open / close for itinerary days, FAQs and "Personalise my trip" */
+/* smooth open / close for FAQs */
 if(!calm){
-  $$('.stages details,.faq details,details.personal').forEach(d=>{
+  $$('.faq details').forEach(d=>{
     const s=d.querySelector('summary');let anim=null;
     s.addEventListener('click',e=>{
       e.preventDefault();if(anim)anim.cancel();

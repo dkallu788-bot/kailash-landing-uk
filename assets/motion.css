@@ -37,8 +37,6 @@ nav a.active{color:var(--gold)}
 .scrollcue{position:absolute;left:50%;bottom:24px;width:26px;height:42px;margin-left:-13px;border:2px solid rgba(255,255,255,.6);border-radius:14px;opacity:0;animation:rise .9s var(--ease) 1.4s forwards}
 .scrollcue::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:wheel 1.8s ease-in-out infinite}
 @keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}70%{opacity:0;transform:translateY(12px)}100%{opacity:0}}
-.photos{transition:background .25s,transform .25s var(--spring)}
-.photos:hover{transform:translateY(-2px)}
 
 /* buttons: lift, shine and a gentle call-to-action pulse */
 .btn{position:relative;overflow:hidden;transition:background .2s,box-shadow .3s,transform .25s var(--spring)}
@@ -73,17 +71,9 @@ header .btn.wa,.mobilebar .btn.wa,.final .btn.wa{animation:ring 3.2s ease-out 2.
 /* planner: focus glow and live feedback */
 .planner{transition:box-shadow .4s var(--ease),transform .4s var(--ease)}
 .planner:focus-within{box-shadow:0 16px 46px rgba(22,48,67,.16),0 0 0 3px rgba(255,198,104,.35)}
-.control select{transition:border-color .2s,box-shadow .2s,transform .2s}
-.control select:focus{box-shadow:0 0 0 3px rgba(6,121,88,.18)}
-.control.filled select{border-color:#067958}
-.control span .icon{transition:transform .4s var(--spring),color .3s}
-.control.filled span .icon{color:#067958;transform:scale(1.12)}
-.schedule.flash{animation:flash .9s var(--ease)}
-@keyframes flash{0%{background:#fff4d6;box-shadow:0 0 0 3px rgba(255,198,104,.45)}100%{background:#f1f7f6;box-shadow:0 0 0 0 rgba(255,198,104,0)}}
-#cost.tick{animation:tick .5s var(--ease)}
-@keyframes tick{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
-#specific:not([hidden]){animation:rise .5s var(--ease)}
-#message:not([hidden]),#consentBox:not([hidden]){animation:rise .45s var(--ease)}
+.control :is(select,input){transition:border-color .2s,box-shadow .2s}
+.control :is(select,input):focus{box-shadow:0 0 0 3px rgba(6,121,88,.18)}
+.control.filled :is(select,input){border-color:#067958}
 
 /* route cards: lift, zoom and tilt */
 .routesGrid article{transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .3s;transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0))}
@@ -96,12 +86,8 @@ header .btn.wa,.mobilebar .btn.wa,.final .btn.wa{animation:ring 3.2s ease-out 2.
 
 /* itinerary timeline */
 .stages{position:relative}
-.stages::before{content:'';position:absolute;left:6px;top:26px;bottom:70px;width:2px;background:linear-gradient(#ffc668,#067958);transform:scaleY(0);transform-origin:top;transition:transform 1.6s var(--ease)}
+.stages::before{content:'';position:absolute;left:17px;top:26px;bottom:70px;width:2px;background:linear-gradient(#ffc668,#067958);transform:scaleY(0);transform-origin:top;transition:transform 1.6s var(--ease)}
 .stages.in::before{transform:scaleY(1)}
-.stages details{position:relative;padding-left:30px}
-.stages details::before{content:'';position:absolute;left:0;top:23px;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid #ffc668;transition:background .3s,transform .3s var(--spring),border-color .3s;z-index:1}
-.stages details[open]::before{background:#067958;border-color:#067958;transform:scale(1.15)}
-.stages .pdf{margin-left:30px}
 summary{transition:color .2s}
 summary:hover{color:var(--gold)}
 summary:after{transition:transform .35s var(--ease)}
@@ -113,35 +99,11 @@ details[open]>summary:after{transform:none}
 .lists li{transition:transform .3s var(--ease)}
 .lists li:hover{transform:translateX(4px)}
 
-/* stories */
-.film img{transition:transform 1s var(--ease)}
-.film:hover img{transform:scale(1.07)}
-.film .play{transition:transform .35s var(--spring)}
-.film:hover .play{transform:scale(1.12)}
-.film .play{animation:ring2 2.4s ease-out infinite}
-@keyframes ring2{0%{box-shadow:0 0 0 0 rgba(255,255,255,.6)}80%,100%{box-shadow:0 0 0 14px rgba(255,255,255,0)}}
-.film{transition:transform .45s var(--ease),box-shadow .45s;transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0))}
-.film:hover{box-shadow:0 22px 44px rgba(16,47,66,.22)}
-
 /* final call to action: slow light sweep */
 .final{position:relative;overflow:hidden;isolation:isolate}
 .final::before{content:'';position:absolute;inset:-40%;z-index:-1;background:radial-gradient(circle at 30% 40%,rgba(255,198,104,.16),transparent 40%),radial-gradient(circle at 70% 60%,rgba(6,121,88,.22),transparent 42%);animation:drift 14s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translate(6%,-4%) rotate(8deg)}}
 
-/* dialogs, floating help, mobile bar */
-dialog[open]{animation:dlg .45s var(--ease)}
-dialog[open]::backdrop{animation:fade .45s ease}
-@keyframes dlg{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
-@keyframes fade{from{opacity:0}}
-#gallery[open] figure{animation:rise .7s var(--ease) both}
-#gallery[open] figure:nth-of-type(2){animation-delay:.08s}
-#gallery[open] figure:nth-of-type(3){animation-delay:.16s}
-#gallery[open] figure:nth-of-type(4){animation-delay:.24s}
-#gallery[open] figure:nth-of-type(5){animation-delay:.32s}
-#help:not([hidden]){animation:helpIn .6s var(--spring)}
-@keyframes helpIn{from{opacity:0;transform:translateY(20px) scale(.8)}}
-#help{transition:transform .25s var(--spring)}
-#help:hover{transform:translateY(-3px)}
 @media(max-width:1120px){
   .scrollcue{display:none}
 }
@@ -152,7 +114,7 @@ dialog[open]::backdrop{animation:fade .45s ease}
   header.scrolled .brand img{width:150px}
   .rv.left,.rv.right{transform:translateY(30px)}
 }
-@media(hover:none){.routesGrid article,.film{transform:none}}
+@media(hover:none){.routesGrid article{transform:none}}
 
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
